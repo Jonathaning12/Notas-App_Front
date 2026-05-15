@@ -1,0 +1,39 @@
+#Node modules
+node_modules/
+
+#Builds
+dist/
+build/
+
+#Env files
+.env
+.env.*.local
+
+#Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log* 
+pnpm-debug.log*
+
+#IDE
+.vscode/
+.idea/
+
+#system files
+.DS_Store
+Thumbs.db
+
+#dependency locks
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+
+#output files
+coverage/
+
+#Archivos de prueba
+*.log
+*.tmp
+*.temp
+
